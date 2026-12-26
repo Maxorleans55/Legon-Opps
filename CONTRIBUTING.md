@@ -1,4 +1,4 @@
-# Helping to build Legon Ops
+# Helping to build Legon Opps
 
 Thank you for looking in. You do not need to be an expert, and you do not need to write C++: models, sounds, facts
 about the campus and play-testing help just as much.
