@@ -1,0 +1,31 @@
+# built by Unreal and Visual Studio
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+.vsconfig
+
+# personal folders and settings
+Content/Developers/
+Content/Collections/
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# unpacked by the import scripts from the .zip files beside them
+Art/UI/
+Art/View/
+Art/Students/Textures/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
